@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "50039743200",
+    "project_id": "kktips-d8e46",
+    "storage_bucket": "kktips-d8e46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50039743200:android:0364fe71902dcddede6685",
+        "android_client_info": {
+          "package_name": "com.kktech.newsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5VjytRdoOMgttWs8qd8PGQnO3xt1exU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50039743200:android:b053839e7204ae1ade6685",
+        "android_client_info": {
+          "package_name": "com.kktech.tipsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5VjytRdoOMgttWs8qd8PGQnO3xt1exU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
